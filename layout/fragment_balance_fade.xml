@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Balance &amp; Fade" android:textColor="@color/text_primary" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="16dp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="24dp">
+        <TextView android:id="@+id/tvBalanceVal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Balance: 5" android:textColor="@color/text_secondary" android:textSize="16sp"/>
+        <TextView android:id="@+id/tvFadeVal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fade: 5" android:textColor="@color/text_secondary" android:textSize="16sp"/>
+    </LinearLayout>
+
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:clipChildren="false">
+
+        <TextView android:id="@+id/labelFront" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FRONT" android:textColor="#777777" android:textStyle="bold" android:textSize="14sp" android:layout_centerHorizontal="true" android:layout_marginBottom="20dp"/>
+
+        <FrameLayout
+            android:id="@+id/touchPadArea"
+            android:layout_width="300dp"  android:layout_height="300dp" android:layout_below="@id/labelFront"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/bg_touch_pad"
+            android:clipChildren="false">
+
+            <View android:layout_width="2dp" android:layout_height="match_parent" android:layout_gravity="center_horizontal" android:background="#3A404D" />
+            <View android:layout_width="match_parent" android:layout_height="2dp" android:layout_gravity="center_vertical" android:background="#3A404D" />
+
+            <ImageView
+                android:id="@+id/thumbCircle"
+                android:layout_width="38dp"  android:layout_height="38dp" android:clickable="false"
+                android:focusable="false"
+                android:src="@drawable/custom_thumb" />
+        </FrameLayout>
+
+        <TextView android:id="@+id/labelRear" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="REAR" android:textColor="#777777" android:textStyle="bold" android:textSize="14sp" android:layout_below="@id/touchPadArea" android:layout_centerHorizontal="true" android:layout_marginTop="20dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LEFT" android:textColor="#777777" android:textStyle="bold" android:textSize="14sp" android:layout_toStartOf="@id/touchPadArea" android:layout_alignTop="@id/touchPadArea" android:layout_alignBottom="@id/touchPadArea" android:gravity="center_vertical" android:layout_marginEnd="24dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RIGHT" android:textColor="#777777" android:textStyle="bold" android:textSize="14sp" android:layout_toEndOf="@id/touchPadArea" android:layout_alignTop="@id/touchPadArea" android:layout_alignBottom="@id/touchPadArea" android:gravity="center_vertical" android:layout_marginStart="24dp"/>
+
+    </RelativeLayout>
+</LinearLayout>

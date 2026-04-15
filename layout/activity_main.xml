@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_dark">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="60dp" android:paddingHorizontal="28dp" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_music_note" app:tint="@color/accent_blue"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp" android:text="Audio Settings" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Master" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginEnd="8dp"/>
+        <ImageButton android:id="@+id/btnMasterMinus" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/bg_circle_button" android:src="@drawable/ic_minus" />
+        <TextView android:id="@+id/tvMasterVolume" android:layout_width="40dp" android:layout_height="wrap_content" android:text="63" android:textAlignment="center" android:textColor="@color/text_primary" android:textSize="22sp" android:textStyle="bold" />
+        <ImageButton android:id="@+id/btnMasterPlus" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/bg_circle_button" android:src="@drawable/ic_plus" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border_dark"/>
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/zoneTabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:paddingBottom="8dp"
+        android:background="@color/background_dark"
+        app:tabIndicatorColor="@color/accent_blue"
+        app:tabSelectedTextColor="@color/text_primary"
+        app:tabTextColor="@color/text_secondary"
+        app:tabMode="scrollable"
+        app:tabMaxWidth="400dp"
+
+        app:tabTextAppearance="@style/CustomTabTextAppearance" />
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border_dark"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/sidebarRecyclerView" android:layout_width="220dp" android:layout_height="match_parent" android:paddingVertical="14dp" android:clipToPadding="false"/>
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/border_dark"/>
+        <FrameLayout android:id="@+id/contentContainer" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:padding="32dp" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/tvFooter" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp" android:text="Driver only" android:textColor="@color/text_tertiary" android:textSize="11sp" android:gravity="center" android:background="@color/background_dark"/>
+</LinearLayout>

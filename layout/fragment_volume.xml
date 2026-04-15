@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <TextView android:id="@+id/tvZoneDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginBottom="18dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Volume" android:textColor="@color/text_primary" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="22dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginBottom="22dp">
+        <TextView android:layout_width="88dp" android:layout_height="wrap_content" android:text="♪ Media" android:textColor="@color/text_secondary" />
+        <SeekBar android:id="@+id/seekMedia" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="39" android:progress="20" android:progressDrawable="@drawable/custom_seekbar_progress" android:thumb="@drawable/custom_thumb" android:splitTrack="false"/>
+        <TextView android:id="@+id/tvMediaVal" android:layout_width="30dp" android:layout_height="wrap_content" android:text="20" android:gravity="end" android:textColor="@color/text_secondary" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/navContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginBottom="22dp">
+        <TextView android:layout_width="88dp" android:layout_height="wrap_content" android:text="➤ Navigation" android:textColor="@color/text_secondary" />
+        <SeekBar android:id="@+id/seekNav" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="39" android:progress="20" android:progressDrawable="@drawable/custom_seekbar_progress" android:thumb="@drawable/custom_thumb" android:splitTrack="false"/>
+        <TextView android:id="@+id/tvNavVal" android:layout_width="30dp" android:layout_height="wrap_content" android:text="15" android:gravity="end" android:textColor="@color/text_secondary" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/phoneContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginBottom="22dp">
+        <TextView android:layout_width="88dp" android:layout_height="wrap_content" android:text="📞 Phone" android:textColor="@color/text_secondary" />
+        <SeekBar android:id="@+id/seekPhone" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="39" android:progress="18" android:progressDrawable="@drawable/custom_seekbar_progress" android:thumb="@drawable/custom_thumb" android:splitTrack="false"/>
+        <TextView android:id="@+id/tvPhoneVal" android:layout_width="30dp" android:layout_height="wrap_content" android:text="18" android:gravity="end" android:textColor="@color/text_secondary" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnMute"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_mute_button"
+        android:text="Mute Zone"
+        android:textColor="@color/text_secondary"
+        android:drawableStart="@drawable/ic_unmute"
+        android:drawablePadding="8dp"
+        android:paddingHorizontal="24dp"
+        android:textAllCaps="false"/>
+</LinearLayout>
